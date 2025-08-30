@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O bloco</title>          <!--Titulo da pagina escolhido no arquivo-->
+    <style>
+        h1 {text-align: center;
+
+        }
+                                    /*Define o posicionamento das tags h1 ate h6*/
+        h3 {
+            text-align: end;
+        }
+
+        .sub{                       /*Adiciona o sublinhado do texto*/
+            text-decoration: underline;
+        }
+
+        .riscado{                   /*Adiciona o riscado do texto*/
+            text-decoration: line-through;
+        }
+
+        .texto_maior{               /*Altera a fonte e a cor do texto em específico*/
+            font-size: 30px;
+            color: blue;
+            font-weight: bold;
+        }
+
+        .center{                    /*Alinha o texto para o centro da página*/
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>(H1)-Centralizado</h1>                       <!--Criação das tags h1 ate h6-->
+        <h2>(H2)-Alinhado à esquerda</h2>
+        <h3>(H3)-Alinhado à direita</h3>
+        <h4>(H4)Subseção</h4>
+        <h5>(H5)Detalhe</h5>
+        <h6>(H6)nota</h6>
+    </header>
+    <nav>
+        <p>                                            <!--Criação dos "links" dentro da tag nav-->   
+            <a href="#posts">Posts |</a>
+            <a href="#lateral">Lateral |</a>
+            <a href="#rodape">Rodapé</a>
+        </p>
+    </nav>
+    <section id="posts">                                <!--Adiciona uma tag pai e outras tags filho com um h2 com texto -->
+        <article class="Post">
+            <header>
+                <h2>Meu Blog - Primeiro Post</h2>
+            </header>                                   <!--Criação dos textos personalizados-->
+            <p>Exemplo de texto em <strong>Negrito</strong> <em>Itálico</em> <span class="sub">Sublinhado</span> 
+                <span class="riscado">Riscado</span><sub>Subscrito</sub> e <sup>Subscrito</sup></p>
+        </article>
+    </section>
+    <p>Exemplo de <span style="font-size: 30px; color: blue; font-weight: bold;">texto estilizado e maior</span> que o restante!</p>
+
+    <div class="center">Este texto está centralizado</div>      
+                                                        <!--Criação do texto justificado com quebra de linhas-->
+    <p style="text-align: justify;">Lorem Ipsum é simplesmente uma simulação de texto da indústria tipográfica e de impressos. O Lorem Ipsum tem sido a simulação de texto padrão da indústria tipográfica e de impressos desde o século XVI, quando um impressor<br>desconhecido pegou uma galera de tipos e os embaralhou para criar um livro de espécimes de tipos. Ele sobreviveu não apenas a cinco séculos, mas também ao salto para a composição eletrônica, permanecendo essencialmente inalterado. Foi popularizado na década de 1960 com o lançamento das folhas Letraset contendo passagens do Lorem Ipsum e, mais recentemente, com softwares de editoração eletrônica como o Aldus PageMaker, incluindo versões do Lorem Ipsum. </p>
+    <aside id="lateral">
+        <h3 style="text-align: left;">Conteúdo relacionado!</h3>
+        <p>Texto explicativo relacionado ao aside!</p>
+    </aside>
+    <footer id="rodape">                                 <!--Criação do rodapé da página-->
+        <p style="text-align: center;">© 2025 – Exemplo didático de HTML da Aula</p>
+    </footer>
+</body>
+</html>
